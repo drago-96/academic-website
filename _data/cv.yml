@@ -1,9 +1,209 @@
 cv:
-  name:
-  label:
-  email:
-  location:
-  image:
-  summary:
-  social_networks: []
-  sections: {}
+  name: Riccardo Zanotto
+  email: riccardo.zanotto@protonmail.com
+  sections:
+    Profile:
+      - bullet: "[LinkedIn](https://www.linkedin.com/in/riccardo-zanotto) · [GitHub](https://github.com/drago-96)
+          · [Google Scholar](https://scholar.google.com/citations?user=nlK6FO0AAAAJ)"
+      - bullet: I’m a PhD candidate in cryptography at CISPA and Saarland
+          University, advised by Nico Döttling. My research spans cryptographic
+          protocol design and cryptanalysis. I’m particularly interested in
+          advanced primitives such as adaptor signatures and fully homomorphic
+          encryption (FHE), as well as in post-quantum constructions based on
+          group actions and isogenies. More broadly, I’m drawn to security
+          questions at the boundaries between layers of a system. What happens
+          when one layer assumes more than the layer beneath it guarantees?
+    Education:
+      - institution: CISPA & Saarland University
+        degree: PhD Candidate
+        area: Computer Science
+        start_date: 2022-09
+        end_date: present
+      - institution: Università di Pisa
+        degree: Master's Degree
+        area: Mathematics
+        start_date: 2018-09
+        end_date: 2021-12
+      - institution: Università di Pisa
+        degree: Bachelor's Degree
+        area: Mathematics
+        start_date: 2015-09
+        end_date: 2018-09
+      - institution: Scuola Normale Superiore
+        degree: Diploma di Licenza (Corso Ordinario)
+        area: Mathematics
+        start_date: 2015-09
+        end_date: 2021-12
+    Publications:
+      - title: "Reverse-Bleichenbacher: Bleichenbacher Attacks are Practical Again"
+        authors:
+          - Y. Lü
+          - L. Hetterich
+          - "**R. Zanotto**"
+          - C. Cremers
+          - M. Schwarz
+          - L. Gerlach
+        journal: NDSS 2027 (accepted)
+        date: 2027
+        url: https://eprint.iacr.org/2026/2414
+        publisher: Y. Lü, L. Hetterich, <strong>R. Zanotto</strong>, C. Cremers,
+          M. Schwarz, L. Gerlach · NDSS 2027 (accepted)
+      - title: "GATOR: Group Action AdapTOR Signatures via MPC-in-the-Head"
+        authors:
+          - N. Döttling
+          - M. Mohamed
+          - "**R. Zanotto**"
+        journal: PKC 2027 (accepted)
+        date: 2027
+        url: https://eprint.iacr.org/2026/1067
+        publisher: N. Döttling, M. Mohamed, <strong>R. Zanotto</strong> · PKC
+          2027 (accepted)
+      - title: "Non-Interactive Atomic Swaps from Standard Signatures: Lower Bounds
+          and Constructions"
+        authors:
+          - X. Liu
+          - "**R. Zanotto**"
+          - V. Zikas
+        journal: ePrint 2026/2277
+        date: 2026
+        url: https://eprint.iacr.org/2026/2277
+        publisher: X. Liu, <strong>R. Zanotto</strong>, V. Zikas · ePrint
+          2026/2277
+      - title: A General Approach to Adaptor Signatures
+        authors:
+          - N. Döttling
+          - S. A. Thyagarajan
+          - P. Soni
+          - J. Taylor
+          - H. Waldner
+          - "**R. Zanotto**"
+        journal: ePrint 2026/1889
+        date: 2026
+        url: https://eprint.iacr.org/2026/1889
+        publisher: N. Döttling, S. A. Thyagarajan, P. Soni, J. Taylor, H.
+          Waldner, <strong>R. Zanotto</strong> · ePrint 2026/1889
+      - title: "How (not) to Switch FHE Schemes: Framework and Attacks in the IND-CPA-D
+          Model"
+        authors:
+          - G. Santato
+          - "**R. Zanotto**"
+        journal: ePrint 2026/285
+        date: 2026
+        url: https://eprint.iacr.org/2026/285
+        publisher: G. Santato, <strong>R. Zanotto</strong> · ePrint 2026/285
+      - title: Non-interactive Blind Signatures from RSA Assumption and More
+        authors:
+          - L. Hanzlik
+          - E. Paracucchi
+          - "**R. Zanotto**"
+        journal: Eurocrypt, Madrid
+        date: 2025
+        doi: 10.1007/978-3-031-91124-8_13
+        url: https://doi.org/10.1007/978-3-031-91124-8_13
+        publisher: L. Hanzlik, E. Paracucchi, <strong>R. Zanotto</strong> ·
+          Eurocrypt, Madrid
+      - title: Rate-1 Fully Local Somewhere Extractable Hashing from DDH
+        authors:
+          - P. Branco
+          - N. Döttling
+          - A. Srinivasan
+          - "**R. Zanotto**"
+        journal: PKC, Sydney
+        date: 2024
+        doi: 10.1007/978-3-031-57725-3_12
+        url: https://doi.org/10.1007/978-3-031-57725-3_12
+        publisher: P. Branco, N. Döttling, A. Srinivasan, <strong>R.
+          Zanotto</strong> · PKC, Sydney
+      - title: Simple Two-Message OT in the Explicit Isogeny Model
+        authors:
+          - E. Orsini
+          - "**R. Zanotto**"
+        journal: IACR Communications in Cryptology
+        date: 2024
+        doi: 10.62056/a39qgy4e-
+        url: https://doi.org/10.62056/a39qgy4e-
+        publisher: E. Orsini, <strong>R. Zanotto</strong> · IACR Communications
+          in Cryptology
+    Talks:
+      - label: ArcticCrypt 2025
+        details: Simple Two-Message OT in the Explicit Isogeny Model (Svalbard).
+      - label: PKC 2024
+        details: Rate-1 Fully Local Somewhere Extractable Hashing from DDH
+          (Sydney).
+    Teaching and Mentoring:
+      - label: "2025"
+        details: Teaching Assistant — Cryptography, Saarland University
+      - label: "2023"
+        details: Co-organizer, Quantum Cryptography seminar, Saarland University
+      - label: 2021 – 2025
+        details: Cybersecurity Trainer, CINI Cybersecurity National Lab
+      - label: 2021 – 2022
+        details: CyberChallenge.IT Tutor, Università di Pisa
+      - label: 2015 – 2021
+        details: National Mathematical Olympiad Team Trainer, Unione Matematica
+          Italiana
+      - label: 2016, 2017
+        details: Mathematical Olympiad Trainer, Liceo Copernico
+    Academic Service:
+      - label: Subreviewer
+        details: PKC 2027; Eurocrypt 2026; CT-RSA, TCC, ACISP and ICALP 2025;
+          Asiacrypt 2024; Asiacrypt and ACNS 2023.
+    Projects:
+      - name: Turing
+        summary: Co-developed a Django web application for Italian mathematics
+          team competitions.
+        url: https://gitlab.com/drago-96/turing
+      - name: Cavacamisa
+        summary: Built a multithreaded C++ simulator for the Italian variant of
+          Beggar-my-neighbour and found a non-terminating deal in 2017. The
+          current repository includes C and CUDA enumerators and a Python
+          reference simulator.
+        url: https://github.com/drago-96/cavacamisa
+      - name: CVE-2022-0778 reproduction
+        summary: Reproduced a disclosed OpenSSL denial-of-service issue and
+          received community pull requests.
+        url: https://github.com/drago-96/CVE-2022-0778
+    Honors and Awards:
+      - name: Crypto & Security
+        title: Crypto & Security
+        summary: "[European Cybersecurity Challenge](https://ecsc.eu/past-editions/2021)
+          2021 (3rd of 19 teams, Team Italy); [NSUCRYPTO](https://nsucrypto.nsu.ru/)
+          2020, university student round (bronze medal); [CryptoWars](https://www.club.di.unimi.it/activities.html)
+          2020 (2nd place); [CyberChallenge.IT](https://cyberchallenge.it/en/halloffame/2020)
+          2020 national attack-and-defense CTF with Team UniPi (1st place); CyberChallenge.IT
+          2020 local jeopardy CTF (1st place)"
+      - name: Programming & Data
+        title: Programming & Data
+        summary: Facebook Hacker Cup 2021 (round 2 participant); Google Code Jam
+          2021 (round 2 participant);
+          [SWERC](https://swerc.eu/2019/theme/scoreboard/public/) 2019–2020
+          (25th of 95 teams)
+      - name: High School Olympiads
+        title: High School Olympiads
+        summary: Represented Italy at the International Mathematical Olympiad
+          (2015); Balkan Mathematical Olympiad 2015 (honorable mention);
+          Romanian Masters of Mathematics 2015 (participant); Italian Physics
+          Olympiad 2015 (gold medal, best theory exam); Italian Mathematical
+          Olympiad 2015 (silver medal); Italian Mathematical Olympiad 2014 (gold
+          medal); Italian Mathematical Olympiad 2013 (gold medal)
+    Technical Skills:
+      - label: Programming
+        details: Python, Bash, C/C++
+      - label: Scientific Software
+        details: SageMath, Magma, LaTeX. Basic MATLAB.
+      - label: Cybersecurity
+        details: Cryptography, web security, penetration testing. Basic
+          pwntools.
+      - label: Web Development
+        details: HTML, Django, Flask, SQL. Basic CSS, JavaScript, and PHP.
+      - label: Systems and Infrastructure
+        details: Linux, Git, Docker, GitLab CI, Apache, DHCP, DNS.
+    Languages:
+      - name: Italian
+        summary: Native speaker.
+      - name: English
+        summary: C1 (Cambridge English First, Grade A).
+      - name: French
+        summary: A2 (DELF).
+      - name: German
+        summary: A1 (self-assessed).

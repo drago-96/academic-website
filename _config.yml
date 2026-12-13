@@ -210,7 +210,6 @@ kramdown:
 include: ["_pages"]
 exclude:
   - al-folio-upgrade-report.md
-  - _pages/cv.md
   - _pages/dropdown.md
   - _pages/profiles.md
   - _pages/repositories.md
